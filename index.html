@@ -510,6 +510,26 @@
       line-height: 1;
     }
 
+    /* ─── Material didático ─── */
+    .flash-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+
+    .flash-samples {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .flash-samples img {
+      width: 100%;
+      height: auto;
+      border-bottom: 1px solid var(--border);
+    }
+
     /* ─── Contato ─── */
     .contact-grid {
       display: grid;
@@ -587,6 +607,7 @@
 
     /* ─── Responsive ─── */
     @media (max-width: 768px) {
+      .flash-grid { grid-template-columns: 1fr; }
       #hero { grid-template-columns: 1fr; padding: 4rem 5% 3rem; }
       .hero-card { display: none; }
       .contact-grid { grid-template-columns: 1fr; }
@@ -606,6 +627,7 @@
     <li><a href="#pesquisa">Pesquisa</a></li>
     <li><a href="#publicacoes">Publicações</a></li>
     <li><a href="#mapas">Mapas</a></li>
+    <li><a href="#material">Flashcards</a></li>
     <li><a href="#contato">Contato</a></li>
   </ul>
 </nav>
@@ -628,7 +650,8 @@
         <a class="btn btn-outline" href="https://orcid.org/0000-0001-8637-7340" target="_blank" rel="noopener">
           🔗 ORCID
         </a>
-        <a class="btn btn-outline" href="#mapas">🗺 Ver Mapas</a>
+        <a class="btn btn-outline" href="#mapas">🗺 Ver Mapas Estáticos</a>
+        <a class="btn btn-outline" href="feiras/">📍 Ver Mapa Carioca de Feiras</a>
       </div>
     </div>
 
@@ -920,11 +943,175 @@
       </div>
 
     </div>
+
+    <div id="feiras-estaticos" style="margin-top: 4rem; scroll-margin-top: calc(var(--nav-h) + 1rem);">
+      <h3 style="font-size: 0.9rem; font-family: 'Inter', sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-muted); margin-bottom: 0.6rem;">Feiras cariocas por Região de Planejamento</h3>
+      <p class="maps-intro">Feiras livres e móveis em atividade por dia da semana, a partir da relação oficial da Coordenadoria de Feiras (SEOP) e dos eixos de logradouros do IPP. No mapa geral, cada feira é um ponto. Nos mapas das Regiões de Planejamento, a linha mostra o trecho da rua ocupado pela feira.</p>
+      <div style="margin: 0 0 1.6rem;"><a class="btn btn-primary" href="feiras/">📍 Ver Mapa Carioca de Feiras (interativo)</a></div>
+      <div class="maps-grid">
+      <div class="map-card" onclick="openLightbox('assets/feiras/00_mapa_geral.jpg', 'Feiras livres e móveis do Rio de Janeiro por dia da semana e Região de Planejamento')">
+        <img class="map-thumb" src="assets/feiras/00_mapa_geral.jpg" alt="Mapa geral das feiras do Rio de Janeiro" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras por dia da semana</h4>
+          <p>Cidade do Rio de Janeiro — 200 feiras</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_1.1_centro.jpg', 'Feiras por dia da semana — RP 1.1 Centro')">
+        <img class="map-thumb" src="assets/feiras/RP_1.1_centro.jpg" alt="Feiras da RP 1.1 Centro" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 1.1 Centro</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_2.1_zona_sul.jpg', 'Feiras por dia da semana — RP 2.1 Zona Sul')">
+        <img class="map-thumb" src="assets/feiras/RP_2.1_zona_sul.jpg" alt="Feiras da RP 2.1 Zona Sul" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 2.1 Zona Sul</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_2.2_tijuca.jpg', 'Feiras por dia da semana — RP 2.2 Tijuca')">
+        <img class="map-thumb" src="assets/feiras/RP_2.2_tijuca.jpg" alt="Feiras da RP 2.2 Tijuca" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 2.2 Tijuca</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_3.1_ramos.jpg', 'Feiras por dia da semana — RP 3.1 Ramos')">
+        <img class="map-thumb" src="assets/feiras/RP_3.1_ramos.jpg" alt="Feiras da RP 3.1 Ramos" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 3.1 Ramos</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_3.2_meier.jpg', 'Feiras por dia da semana — RP 3.2 Méier')">
+        <img class="map-thumb" src="assets/feiras/RP_3.2_meier.jpg" alt="Feiras da RP 3.2 Méier" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 3.2 Méier</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_3.3_madureira.jpg', 'Feiras por dia da semana — RP 3.3 Madureira')">
+        <img class="map-thumb" src="assets/feiras/RP_3.3_madureira.jpg" alt="Feiras da RP 3.3 Madureira" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 3.3 Madureira</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_3.4_inhauma.jpg', 'Feiras por dia da semana — RP 3.4 Inhaúma')">
+        <img class="map-thumb" src="assets/feiras/RP_3.4_inhauma.jpg" alt="Feiras da RP 3.4 Inhaúma" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 3.4 Inhaúma</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_3.5_penha.jpg', 'Feiras por dia da semana — RP 3.5 Penha')">
+        <img class="map-thumb" src="assets/feiras/RP_3.5_penha.jpg" alt="Feiras da RP 3.5 Penha" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 3.5 Penha</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_3.6_pavuna.jpg', 'Feiras por dia da semana — RP 3.6 Pavuna')">
+        <img class="map-thumb" src="assets/feiras/RP_3.6_pavuna.jpg" alt="Feiras da RP 3.6 Pavuna" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 3.6 Pavuna</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_3.7_ilha_do_governador.jpg', 'Feiras por dia da semana — RP 3.7 Ilha do Governador')">
+        <img class="map-thumb" src="assets/feiras/RP_3.7_ilha_do_governador.jpg" alt="Feiras da RP 3.7 Ilha do Governador" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 3.7 Ilha do Governador</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_4.1_jacarepagua.jpg', 'Feiras por dia da semana — RP 4.1 Jacarepaguá')">
+        <img class="map-thumb" src="assets/feiras/RP_4.1_jacarepagua.jpg" alt="Feiras da RP 4.1 Jacarepaguá" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 4.1 Jacarepaguá</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_4.2_barra_da_tijuca.jpg', 'Feiras por dia da semana — RP 4.2 Barra da Tijuca')">
+        <img class="map-thumb" src="assets/feiras/RP_4.2_barra_da_tijuca.jpg" alt="Feiras da RP 4.2 Barra da Tijuca" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 4.2 Barra da Tijuca</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_5.1_bangu.jpg', 'Feiras por dia da semana — RP 5.1 Bangu')">
+        <img class="map-thumb" src="assets/feiras/RP_5.1_bangu.jpg" alt="Feiras da RP 5.1 Bangu" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 5.1 Bangu</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_5.2_campo_grande.jpg', 'Feiras por dia da semana — RP 5.2 Campo Grande')">
+        <img class="map-thumb" src="assets/feiras/RP_5.2_campo_grande.jpg" alt="Feiras da RP 5.2 Campo Grande" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 5.2 Campo Grande</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+
+      <div class="map-card" onclick="openLightbox('assets/feiras/RP_5.3_santa_cruz.jpg', 'Feiras por dia da semana — RP 5.3 Santa Cruz')">
+        <img class="map-thumb" src="assets/feiras/RP_5.3_santa_cruz.jpg" alt="Feiras da RP 5.3 Santa Cruz" loading="lazy" />
+        <div class="map-info">
+          <h4>Feiras — RP 5.3 Santa Cruz</h4>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ─── Material didático ─── -->
+<div style="background: var(--bg);">
+  <section id="material">
+    <div class="section-label">Material didático</div>
+    <h2>Flashcards de Geografia</h2>
+    <div class="section-rule"></div>
+
+    <div class="flash-grid">
+      <div>
+        <p class="maps-intro" style="margin-bottom: 1rem;">Flashcards de Geografia para o Ensino Médio, feitos a partir dos meus decks de Anki de 2026. São 50 temas e 1.734 cartas: 16 temas do 1º ano, 14 do 2º ano e 20 do 3º ano. Cada tema é um PDF em A4 com 10 cartas por folha.</p>
+        <p class="maps-intro" style="margin-bottom: 1rem;">A frente traz a pergunta ou a lacuna. O verso traz a resposta e a dificuldade em pontos: 1 ponto para termo ou definição curta, 2 pontos para relação entre conceitos, datas e números, 3 pontos para processo, causa, comparação ou cálculo.</p>
+        <p class="maps-intro" style="margin-bottom: 1.6rem; font-size: 0.85rem; color: var(--text-muted);">Impressão: escala 100%, frente e verso virando pela borda longa, papel de 240 a 300 g/m². Cortar com estilete e régua nas marcas.</p>
+        <a class="btn btn-primary" href="downloads/Flashcards_Geografia_EM_A4.rar" download>⬇ Baixar flashcards (.rar, 7,7 MB)</a>
+      </div>
+
+      <div class="flash-samples">
+        <div class="map-card" onclick="openLightbox('assets/flashcards/amostra_frente.jpg', 'Amostra: 1EM · 01 Coordenadas geográficas e cartografia, folha 1, frente')">
+          <img src="assets/flashcards/amostra_frente.jpg" alt="Amostra da frente dos flashcards" loading="lazy" />
+          <div class="map-info"><h4>Frente</h4><p>1EM · Coordenadas geográficas</p></div>
+        </div>
+        <div class="map-card" onclick="openLightbox('assets/flashcards/amostra_verso.jpg', 'Amostra: 1EM · 01 Coordenadas geográficas e cartografia, folha 1, verso')">
+          <img src="assets/flashcards/amostra_verso.jpg" alt="Amostra do verso dos flashcards" loading="lazy" />
+          <div class="map-info"><h4>Verso</h4><p>Resposta e pontuação</p></div>
+        </div>
+      </div>
+    </div>
   </section>
 </div>
 
 <!-- ─── Contato ─── -->
-<div style="background: var(--bg);">
+<div style="background: var(--bg-alt);">
   <section id="contato">
     <div class="section-label">Contato</div>
     <h2>Entre em contato</h2>
